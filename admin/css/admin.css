@@ -1,0 +1,421 @@
+
+
+/* Enhanced Admin Panel Styles */
+:root {
+    --primary-color: #4cb3f7;
+    --primary-dark: #004fb0;
+    --secondary-color: #018638;
+    --danger-color: rgb(184, 11, 8);
+    --warning-color: #f29c1a;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+    --gray-color: #6c757d;
+    --light-gray: #e9ecef;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e7f3ff;
+    color: #333;
+  }
+  
+  /* Sidebar styling */
+  .sidebar {
+    background: linear-gradient(172deg, var(--primary-dark), #000000);
+
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    padding: 0;
+    box-shadow: inset -1px 0 0 rgba(0, 0, 0, .1);
+    transition: var(--transition);
+  }
+  
+  .sidebar .nav-link {
+    color: rgba(255, 255, 255, .75);
+    padding: 1rem 1.5rem;
+    font-weight: 500;
+    border-left: 3px solid transparent;
+    transition: var(--transition);
+  }
+  
+  .sidebar .nav-link:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, .1);
+    border-left: 3px solid var(--primary-color);
+  }
+  
+  .sidebar .nav-link.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, .1);
+    border-left: 3px solid var(--primary-color);
+    border-radius: 8px;
+  }
+  
+  .sidebar .nav-link i {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+  }
+  
+  .sidebar-heading {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    padding: 1rem 1.5rem;
+    color: rgba(255, 255, 255, .5);
+  }
+  
+  .sidebar-brand {
+    padding: 1.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #fff;
+    background-color: #00479d;
+    margin-bottom: 1rem;
+  }
+  
+  /* Main content area */
+  .main-content {
+    padding-top: 40px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    transition: var(--transition);
+  }
+  
+  @media (min-width: 768px) {
+    .main-content {
+      margin-left: 16.66667%;
+    }
+  }
+  
+  /* Card styling */
+  .card {
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 1.5rem;
+    transition: var(--transition);
+  }
+  
+  .card:hover {
+    /* box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); */
+    box-shadow: 2px 8px 25px rgb(0 11 58 / 10%) !important;
+  }
+  
+  .card-header {
+    background-color: #fff;
+    border-bottom: 1px solid rgba(0, 0, 0, .125);
+    padding: 1.25rem 1.5rem;
+  }
+  
+  .card-title {
+    margin-bottom: 0;
+    color: var(--dark-color);
+    font-weight: 600;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+  
+  /* Stat cards */
+  .stat-card {
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 1.5rem !important;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: var(--transition);
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-5px); 
+    /* transform: scale(1.05); */
+    transition: transform 0.3s ease;
+  }
+  
+  .stat-card h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  
+  .stat-card p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 0;
+    opacity: 0.9;
+  }
+  
+  /* Table styling */
+  .table {
+    margin-bottom: 0;
+  }
+  
+  .table thead th {
+    border-top: 0;
+    border-bottom: 2px solid var(--light-gray);
+    font-weight: 600;
+    color: var(--gray-color);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+  }
+  
+  .table td {
+    vertical-align: middle;
+    padding: 1rem 0.75rem;
+  }
+  
+  /* Food image thumbnails */
+  .food-image {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    border: 2px solid var(--light-gray);
+  }
+  
+  /* Buttons styling */
+  .btn {
+    border-radius: var(--border-radius);
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    transition: var(--transition);
+    
+  }
+  
+  .btn-primary {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+  }
+  
+  .btn-primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+  }
+  
+  .btn-success {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+  }
+  
+  .btn-danger {
+    background-color: var(--danger-color);
+    border-color: var(--danger-color);
+  }
+  
+  .btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+  }
+  
+  /* Forms styling */
+  .form-control, .form-select {
+    padding: 0.35rem 1.5rem;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--light-gray);
+    transition: var(--transition);
+  }
+  
+  .form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+  }
+  
+  .form-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: var(--dark-color);
+  }
+  
+  /* Login page styling */
+  .admin-login {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(175deg, #000000, #cfe5ff);
+    background-size: cover;
+  }
+  
+  .login-card {
+    background: rgb(255, 244, 244);
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: 0 0 35px rgba(219, 212, 212, 0.2);
+    width: 100%;
+  }
+  
+  /* Alerts */
+  .alert {
+    border-radius: var(--border-radius);
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5rem;
+    border: none;
+  }
+  
+  .alert-success {
+    background-color: rgba(46, 204, 113, 0.1);
+    color: var(--secondary-color);
+  }
+  
+  .alert-danger {
+    background-color: rgba(231, 76, 60, 0.1);
+    color: var(--danger-color);
+  }
+  
+  /* Badges */
+  .badge {
+    padding: 0.5em 0.65em;
+    font-weight: 500;
+    border-radius: 50rem;
+  }
+  
+  /* Status handling */
+  .status-select {
+    width: auto;
+    display: inline-block;
+  }
+  
+  /* Modal styling */
+  .modal-content {
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+  }
+  
+  .modal-header {
+    border-bottom: 1px solid var(--light-gray);
+    background-color: var(--light-color);
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+  }
+  
+  /* Media queries for better responsiveness */
+  @media (max-width: 767.98px) {
+    .sidebar {
+      position: fixed;
+      top: 56px;
+      bottom: 0;
+      left: 0;
+      z-index: 99;
+      padding: 0;
+      width: 40%;
+      overflow-y: auto;
+      transform: translateX(-100%);
+    }
+    
+    .sidebar.show {
+      transform: translateX(0);
+    }
+    
+    .main-content {
+      margin-left: 0;
+      padding-top: 70px;
+    }
+    
+    .navbar {
+      box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    }
+  }
+  
+  /* Animation for page transitions */
+  .fade-in {
+    animation: fadeIn 0.3s ease-in;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+
+  /* Category Badge Colors - Add to admin.css */
+.badge.category-badge {
+  font-weight: 500;
+  padding: 0.5em 0.75em;
+}
+
+/* Colors for 15 different categories */
+.badge.category-1 {
+  background-color: #17a2b8; /* Info blue */
+  color: #212529;
+}
+
+.badge.category-2 {
+  background-color: #28a745; /* Green */
+  color: #fff;
+}
+
+.badge.category-3 {
+  background-color: #fd7e14; /* Orange */
+  color: #fff;
+}
+
+.badge.category-4 {
+  background-color: #6f42c1; /* Purple */
+  color: #fff;
+}
+
+.badge.category-5 {
+  background-color: #e83e8c; /* Pink */
+  color: #fff;
+}
+
+.badge.category-6 {
+  background-color: #20c997; /* Teal */
+  color: #212529;
+}
+
+.badge.category-7 {
+  background-color: #6c757d; /* Gray */
+  color: #fff;
+}
+
+.badge.category-8 {
+  background-color: #ffc107; /* Yellow */
+  color: #212529;
+}
+
+.badge.category-9 {
+  background-color: #dc3545; /* Red */
+  color: #fff;
+}
+
+.badge.category-10 {
+  background-color: #007bff; /* Primary blue */
+  color: #fff;
+}
+
+.badge.category-11 {
+  background-color: #5e35b1; /* Deep purple */
+  color: #fff;
+}
+
+.badge.category-12 {
+  background-color: #00897b; /* Dark teal */
+  color: #fff;
+}
+
+.badge.category-13 {
+  background-color: #ff5722; /* Deep orange */
+  color: #fff;
+}
+
+.badge.category-14 {
+  background-color: #795548; /* Brown */
+  color: #fff;
+}
+
+.badge.category-15 {
+  background-color: #3f51b5; /* Indigo */
+  color: #fff;
+}

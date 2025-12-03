@@ -1,0 +1,9 @@
+# Ignore operating system files
+.DS_Store
+Thumbs.db
+
+# Ignore the actual food images uploaded by users
+uploads/*
+!uploads/.gitkeep
+
+vendor/

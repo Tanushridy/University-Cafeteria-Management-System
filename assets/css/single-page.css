@@ -1,0 +1,279 @@
+
+/* Enhanced Breadcrumb */
+.breadcrumb-item + .breadcrumb-item::before {
+    color: #aaa;
+    content: ">";
+}
+
+/* Enhanced Food Details Section */
+.food-detail-img {
+    object-fit: cover;
+    height: 450px;
+}
+
+/* Enhanced Dietary Tags */
+.dietary-tags .badge {
+    font-size: 0.85rem;
+    padding: 8px 15px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    border-radius: 20px;
+    background-color: #f0f0f0;
+    color: var(--primary-color);
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* Review Form Enhancements */
+.write-review {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.rating-selector {
+    margin-bottom: 20px;
+}
+
+.rating-selector i {
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 2rem;
+    color: #ddd;
+    margin-right: 10px;
+}
+
+.rating-selector i:hover,
+.rating-selector i.fas,
+.rating-selector i.selected {
+    color: #ffc107;
+}
+
+/* Star animation on hover */
+.rating-selector i:hover ~ i {
+    animation: star-pulse 0.5s infinite alternate;
+}
+
+@keyframes star-pulse {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.2);
+    }
+}
+
+/* Review card enhancements */
+.review-card {
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.review-card:hover {
+    transform: translateY(-3px);
+    border-left: 4px solid var(--accent-color);
+}
+
+.reviewer-avatar {
+    text-transform: uppercase;
+    background-image: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+}
+
+.no-reviews {
+    padding: 30px;
+    text-align: center;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    color: #666;
+}
+
+/* Review form animations */
+.write-review .form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(var(--accent-color-rgb), 0.25);
+    border-color: var(--accent-color);
+}
+
+.write-review .btn-primary {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    transition: all 0.3s ease;
+    padding: 10px 25px;
+    border-radius: 30px;
+}
+
+.write-review .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(var(--accent-color-rgb), 0.4);
+}
+
+/* Form feedback animations */
+.form-control.is-valid,
+.was-validated .form-control:valid {
+    border-color: #198754;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23198754' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.form-control.is-invalid,
+.was-validated .form-control:invalid {
+    border-color: #dc3545;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(0.375em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+/* Success message after review submission */
+.review-success {
+    display: none;
+    padding: 20px;
+    background-color: #d4edda;
+    border-left: 4px solid #28a745;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.review-success.show {
+    display: block;
+    animation: slideDown 0.5s ease forwards;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Add to cart button animation */
+.btn-add-cart:active {
+    transform: scale(0.95);
+}
+
+/* Tab transitions */
+.tab-pane {
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Nav tab hover effects */
+.nav-tabs .nav-link {
+    position: relative;
+    overflow: hidden;
+    color: var(--secondary-color) !important;
+
+}
+
+.nav-tabs .nav-link:before {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background-color: var(--accent-color);
+    transition: width 0.3s ease;
+}
+
+/* Update the hover effect to work with gradient text */
+.nav-tabs .nav-link:hover {
+    opacity: 0.8;
+
+}
+
+.nav-tabs .nav-link:hover:before {
+    width: 100%;
+}
+
+/* Update active state */
+.nav-tabs .nav-link.active {
+    background-image: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent !important;
+    font-weight: bold;
+}
+
+/* Enhanced related items section */
+.related-card {
+    overflow: hidden;
+}
+
+.related-img-container {
+    overflow: hidden;
+    position: relative;
+    height: 180px;
+}
+
+.related-img {
+    transition: transform 0.5s ease;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.related-card:hover .related-img {
+    transform: scale(1.1);
+}
+
+.related-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.related-quick-add {
+    background-color: var(--accent-color);
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.related-quick-add:hover {
+    transform: scale(1.1);
+    box-shadow: 0 3px 10px rgba(var(--accent-color-rgb), 0.4);
+}
+
+/* Mobile adjustments for review section */
+@media (max-width: 576px) {
+    .review-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .review-rating {
+        margin-top: 10px;
+    }
+    
+    .reviewer-avatar {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+    
+    .rating-selector i {
+        font-size: 1.5rem;
+        margin-right: 5px;
+    }
+}
+
